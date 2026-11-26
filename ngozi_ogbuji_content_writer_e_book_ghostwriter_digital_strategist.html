@@ -1,0 +1,1332 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Executive Portfolio & Resume of Ngozi Ogbuji — Content Writer, E-Book Ghostwriter & Digital Strategist specializing in storytelling, SEO, digital publishing, and brand growth." />
+  <meta name="keywords" content="Ngozi Ogbuji, Content Writer, E-Book Ghostwriter, Digital Strategist, SEO Writer, Canva Designer, Amazon Kindle Publishing, Selar" />
+  <meta name="author" content="Ngozi Ogbuji" />
+  <title>Ngozi Ogbuji | Content Writer, E-Book Ghostwriter &amp; Digital Strategist</title>
+
+  <!-- Google Fonts: Playfair Display (Editorial Authority) & Inter (Clean Body Legibility) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome 6 for Crisp Executive & Social Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            serif: ['Playfair Display', 'Georgia', 'serif'],
+          },
+          colors: {
+            obsidian: '#0F172A',
+            charcoal: '#111827',
+            royal: '#1D4ED8',
+            amberAccent: '#D97706',
+            softSlate: '#F3F4F6',
+          },
+          boxShadow: {
+            'editorial': '0 20px 45px -15px rgba(15, 23, 42, 0.12)',
+            'card': '0 10px 30px -10px rgba(15, 23, 42, 0.08)',
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* Subtle custom editorial enhancements */
+    .glass-nav {
+      background: rgba(15, 23, 42, 0.92);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+    }
+    .gold-underline {
+      position: relative;
+      display: inline-block;
+    }
+    .gold-underline::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      bottom: -6px;
+      width: 56px;
+      height: 3px;
+      background: linear-gradient(90deg, #D97706, #1D4ED8);
+      border-radius: 9999px;
+    }
+    /* Smooth transition for filtered portfolio cards */
+    .project-card {
+      transition: transform 0.25s ease, box-shadow 0.25s ease, opacity 0.25s ease;
+    }
+    .project-card:hover {
+      transform: translateY(-4px);
+    }
+  </style>
+</head>
+<body class="bg-white text-slate-800 font-sans antialiased selection:bg-blue-700 selection:text-white overflow-x-hidden">
+
+  <!-- =====================================================================
+       TOAST NOTIFICATION BANNER (Replaces alert() for copy/CV feedback)
+       ===================================================================== -->
+  <div id="toast-notification" role="status" aria-live="polite" class="fixed bottom-6 right-6 z-50 hidden transform transition-all duration-300 translate-y-4 opacity-0">
+    <div class="bg-obsidian text-white border border-slate-700 shadow-2xl rounded-xl px-5 py-3.5 flex items-center gap-3 max-w-sm">
+      <span id="toast-icon" class="w-8 h-8 rounded-full bg-amber-500/20 text-amber-400 flex items-center justify-center flex-shrink-0">
+        <i class="fa-solid fa-check"></i>
+      </span>
+      <p id="toast-message" class="text-sm font-medium leading-snug">Action completed.</p>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       STICKY RESPONSIVE NAVIGATION BAR
+       ===================================================================== -->
+  <header class="sticky top-0 z-40 glass-nav border-b border-slate-800/80 text-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <!-- Brand Monogram & Name -->
+        <a href="#top" class="flex items-center gap-3 group focus:outline-none">
+          <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-blue-600 to-amber-600 flex items-center justify-center font-serif font-bold text-lg text-white shadow-md group-hover:scale-105 transition-transform">
+            NO
+          </div>
+          <div>
+            <span class="font-serif font-bold text-lg tracking-wide block leading-none">Ngozi Ogbuji</span>
+            <span class="text-[11px] uppercase tracking-widest text-slate-400 font-medium">Content &amp; Digital Strategist</span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-300" aria-label="Main Navigation">
+          <a href="#about" class="hover:text-white transition-colors py-2">About Me</a>
+          <a href="#expertise" class="hover:text-white transition-colors py-2">Skills &amp; Services</a>
+          <a href="#portfolio" class="hover:text-white transition-colors py-2">What I Do</a>
+          <a href="#testimonials" class="hover:text-white transition-colors py-2">Testimonials</a>
+          <a href="#contact" class="hover:text-white transition-colors py-2">Contact</a>
+        </nav>
+
+        <!-- Desktop Primary CTA: Download CV -->
+        <div class="hidden md:flex items-center gap-3">
+          <a href="./Ngozi_Ogbuji_CV.pdf" download="Ngozi_Ogbuji_CV.pdf" onclick="handleCvDownload(event)" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-blue-700 hover:bg-blue-600 text-white text-sm font-semibold shadow-md transition-all">
+            <i class="fa-solid fa-file-arrow-down"></i>
+            <span>Download CV</span>
+          </a>
+        </div>
+
+        <!-- Mobile Hamburger Button -->
+        <button id="mobile-menu-btn" type="button" aria-label="Toggle Menu" aria-expanded="false" class="md:hidden p-3 rounded-xl text-slate-300 hover:text-white hover:bg-slate-800 focus:outline-none">
+          <i id="mobile-menu-icon" class="fa-solid fa-bars text-xl"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown Navigation -->
+    <div id="mobile-menu" class="hidden md:hidden bg-charcoal border-t border-slate-800 px-4 pt-3 pb-6 space-y-2">
+      <a href="#about" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-slate-200 hover:bg-slate-800">About Me</a>
+      <a href="#expertise" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-slate-200 hover:bg-slate-800">Skills &amp; Services</a>
+      <a href="#portfolio" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-slate-200 hover:bg-slate-800">What I Do</a>
+      <a href="#testimonials" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-slate-200 hover:bg-slate-800">Testimonials</a>
+      <a href="#contact" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-slate-200 hover:bg-slate-800">Contact</a>
+      <div class="pt-3 border-t border-slate-800 flex flex-col sm:flex-row gap-3">
+        <a href="./Ngozi_Ogbuji_CV.pdf" download="Ngozi_Ogbuji_CV.pdf" onclick="handleCvDownload(event)" class="w-full inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl bg-blue-700 hover:bg-blue-600 text-white font-semibold text-sm">
+          <i class="fa-solid fa-file-arrow-down"></i>
+          <span>Download CV (PDF)</span>
+        </a>
+        <a href="#contact" class="mobile-nav-link w-full inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl bg-amber-600 hover:bg-amber-500 text-white font-semibold text-sm">
+          <span>Hire Me</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- =====================================================================
+       1. HERO SECTION (High-Contrast Obsidian Executive Header)
+       ===================================================================== -->
+  <section id="top" class="relative bg-obsidian text-white overflow-hidden">
+    <!-- Decorative subtle radial glow -->
+    <div class="absolute -top-24 -right-24 w-96 h-96 bg-blue-700/20 rounded-full blur-3xl pointer-events-none"></div>
+    <div class="absolute bottom-0 left-0 w-80 h-80 bg-amber-600/10 rounded-full blur-3xl pointer-events-none"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24 lg:py-28 relative z-10">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-10 items-center">
+        
+        <!-- Left Column: Executive Greeting, Headline & Actions -->
+        <div class="lg:col-span-7 text-center lg:text-left space-y-6">
+          <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-slate-800/90 border border-slate-700 text-amber-400 text-xs sm:text-sm font-medium tracking-wide">
+            <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+            <span>Available for Remote Projects &amp; Retainers Worldwide</span>
+          </div>
+
+          <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight leading-tight text-white">
+            Hello Everyone, <br class="hidden sm:inline" />
+            I am <span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-blue-200 to-amber-300">Ngozi Ogbuji</span>
+          </h1>
+
+          <p class="text-lg sm:text-xl font-semibold text-blue-300 tracking-wide">
+            Content Writer, E-Book Ghostwriter &amp; Digital Strategist
+          </p>
+
+          <p class="text-base sm:text-lg text-slate-300 max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+            Helping brands, executives, and creators grow visibility, trust, and conversions through strategic storytelling, SEO content, digital publishing, and high-converting visual media.
+          </p>
+
+          <!-- Primary CTA Buttons -->
+          <div class="pt-2 flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
+            <a href="./Ngozi_Ogbuji_CV.pdf" download="Ngozi_Ogbuji_CV.pdf" onclick="handleCvDownload(event)" class="w-full sm:w-auto inline-flex items-center justify-center gap-3 px-7 py-4 rounded-xl bg-blue-700 hover:bg-blue-600 text-white font-semibold text-base shadow-lg shadow-blue-900/40 transition-all">
+              <i class="fa-solid fa-file-pdf text-lg"></i>
+              <span>Download CV (PDF)</span>
+            </a>
+
+            <a href="#contact" class="w-full sm:w-auto inline-flex items-center justify-center gap-3 px-7 py-4 rounded-xl bg-amber-600 hover:bg-amber-500 text-white font-semibold text-base shadow-lg shadow-amber-900/30 transition-all">
+              <span>Hire Me</span>
+              <i class="fa-solid fa-arrow-right"></i>
+            </a>
+
+            <a href="#portfolio" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-4 rounded-xl border border-slate-600 hover:border-slate-400 text-slate-200 hover:text-white font-medium text-base transition-all">
+              <span>View Work</span>
+            </a>
+          </div>
+
+          <!-- GitHub Pages CV Setup Helper Banner -->
+          <div class="pt-3">
+            <button type="button" onclick="openSetupModal()" class="inline-flex items-center gap-2 text-xs text-slate-400 hover:text-amber-300 transition-colors underline decoration-slate-600 underline-offset-4">
+              <i class="fa-brands fa-github"></i>
+              <span>Hosting Note: Place <code>Ngozi_Ogbuji_CV.pdf</code> in your GitHub repo root for instant 1-click PDF download</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Right Column: Editorial Portrait Frame with Styled SVG/Initials Fallback -->
+        <div class="lg:col-span-5 flex justify-center">
+          <div class="relative w-72 sm:w-80 md:w-96">
+            <!-- Decorative Offset Gold/Royal Frame -->
+            <div class="absolute -inset-3 rounded-3xl bg-gradient-to-tr from-blue-700 via-slate-700 to-amber-500 opacity-75 blur-sm"></div>
+            <div class="relative rounded-3xl overflow-hidden bg-charcoal border-2 border-slate-700 shadow-2xl aspect-[4/5]">
+              <!-- Primary Image (Loads ./images/ngozi-hero.jpg once uploaded to GitHub) -->
+              <img 
+                src="./images/ngozi-hero.jpg" 
+                alt="Ngozi Ogbuji — Content Writer, E-Book Ghostwriter & Digital Strategist" 
+                class="w-full h-full object-cover object-top"
+                onerror="this.style.display='none'; document.getElementById('hero-portrait-fallback').classList.remove('hidden');"
+              />
+              <!-- Styled Executive Fallback when local image file is not yet uploaded -->
+              <div id="hero-portrait-fallback" class="hidden w-full h-full flex flex-col items-center justify-center bg-gradient-to-b from-slate-800 to-obsidian p-6 text-center">
+                <div class="w-28 h-28 rounded-full bg-gradient-to-br from-blue-600 to-amber-600 p-1 shadow-xl mb-5">
+                  <div class="w-full h-full rounded-full bg-obsidian flex items-center justify-center">
+                    <span class="font-serif text-4xl font-bold text-white tracking-wider">NO</span>
+                  </div>
+                </div>
+                <p class="font-serif text-xl font-bold text-white">Ngozi Ogbuji</p>
+                <p class="text-xs uppercase tracking-widest text-amber-400 mt-1">Executive Portrait</p>
+                <p class="text-xs text-slate-400 mt-4 max-w-[210px] leading-relaxed">
+                  Upload your hero photo to <code class="text-slate-200">images/ngozi-hero.jpg</code> in your repository to display here.
+                </p>
+              </div>
+
+              <!-- Subtle Bottom Caption Overlay -->
+              <div class="absolute bottom-0 inset-x-0 bg-gradient-to-t from-obsidian/95 via-obsidian/70 to-transparent p-5">
+                <div class="flex items-center justify-between">
+                  <div>
+                    <p class="text-white font-semibold text-sm">Ngozi Ogbuji</p>
+                    <p class="text-slate-300 text-xs">Storyteller &amp; Digital Strategist</p>
+                  </div>
+                  <span class="px-2.5 py-1 rounded-lg bg-amber-500/20 border border-amber-400/40 text-amber-300 text-xs font-medium">
+                    Verified Pro
+                  </span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       2. ABOUT ME SECTION (Soft Slate Editorial Background)
+       ===================================================================== -->
+  <section id="about" class="py-20 sm:py-24 bg-softSlate border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        
+        <!-- Left Column: Secondary Portrait Frame -->
+        <div class="lg:col-span-5 flex justify-center">
+          <div class="relative w-72 sm:w-80 rounded-2xl overflow-hidden bg-white p-3 shadow-editorial border border-slate-200">
+            <div class="rounded-xl overflow-hidden aspect-[4/5] bg-slate-900 relative">
+              <img 
+                src="./images/ngozi-about.jpg" 
+                alt="Ngozi Ogbuji — Content Creator and Digital Strategist" 
+                class="w-full h-full object-cover object-top"
+                onerror="this.style.display='none'; document.getElementById('about-portrait-fallback').classList.remove('hidden');"
+              />
+              <!-- Fallback Monogram Card -->
+              <div id="about-portrait-fallback" class="hidden w-full h-full flex flex-col items-center justify-center bg-gradient-to-br from-slate-900 via-obsidian to-blue-950 p-6 text-center text-white">
+                <svg class="w-16 h-16 text-amber-400 mb-4 opacity-90" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.042A8.967 8.967 0 006 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 016 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 016-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0018 18a8.967 8.967 0 00-6 2.292m0-14.25v14.25" />
+                </svg>
+                <p class="font-serif text-lg font-bold">Strategic Storytelling</p>
+                <p class="text-xs text-slate-300 mt-2">Upload <code class="text-amber-300">images/ngozi-about.jpg</code> to customize this portrait.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Column: Narrative Bio & Executive Metrics -->
+        <div class="lg:col-span-7 space-y-6">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-widest text-blue-700">Executive Profile</span>
+            <h2 class="font-serif text-3xl sm:text-4xl font-bold text-obsidian mt-2 gold-underline">About Me</h2>
+          </div>
+
+          <div class="space-y-4 text-slate-700 text-base sm:text-lg leading-relaxed pt-2">
+            <p>
+              I am a versatile content creator, writer, and digital strategist with strong expertise in content strategy and digital marketing. I help brands, entrepreneurs, and creators grow visibility, trust, and sales through compelling storytelling, strategic content, and visually engaging media.
+            </p>
+            <p>
+              My work combines writing, video storytelling, and design to deliver content that educates, inspires, and converts. I specialize in content that connects emotionally while remaining goal-driven and results-focused.
+            </p>
+          </div>
+
+          <!-- Key Highlights / Metrics Strip -->
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 pt-4">
+            <div class="bg-white rounded-2xl p-4 border border-slate-200 shadow-sm">
+              <p class="font-serif text-2xl font-bold text-blue-700">10+</p>
+              <p class="text-xs font-semibold text-slate-600 mt-1">E-Books Authored &amp; Ghostwritten</p>
+            </div>
+            <div class="bg-white rounded-2xl p-4 border border-slate-200 shadow-sm">
+              <p class="font-serif text-2xl font-bold text-amber-600">360°</p>
+              <p class="text-xs font-semibold text-slate-600 mt-1">Multi-Platform Content Strategy</p>
+            </div>
+            <div class="bg-white rounded-2xl p-4 border border-slate-200 shadow-sm">
+              <p class="font-serif text-2xl font-bold text-obsidian">SEO</p>
+              <p class="text-xs font-semibold text-slate-600 mt-1">Executive Brand Positioning</p>
+            </div>
+            <div class="bg-white rounded-2xl p-4 border border-slate-200 shadow-sm">
+              <p class="font-serif text-2xl font-bold text-emerald-700">Global</p>
+              <p class="text-xs font-semibold text-slate-600 mt-1">Remote Availability</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       3. CORE SKILLS & SERVICES MATRIX
+       ===================================================================== -->
+  <section id="expertise" class="py-20 sm:py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <!-- Section Header -->
+      <div class="text-center max-w-3xl mx-auto mb-14">
+        <span class="text-xs font-bold uppercase tracking-widest text-amber-600">Capabilities &amp; Value Proposition</span>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-obsidian mt-2">Core Skills &amp; Services</h2>
+        <p class="text-slate-600 mt-3 text-base sm:text-lg">
+          End-to-end editorial execution, digital publishing, and brand storytelling tailored for measurable growth.
+        </p>
+      </div>
+
+      <!-- Dual-Column Executive Showcase -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-10">
+        
+        <!-- Left Card: Core Skills -->
+        <div class="rounded-3xl bg-softSlate border border-slate-200 p-7 sm:p-9 shadow-card">
+          <div class="flex items-center gap-4 mb-6">
+            <div class="w-12 h-12 rounded-2xl bg-obsidian text-amber-400 flex items-center justify-center text-xl shadow-md">
+              <i class="fa-solid fa-pen-nib"></i>
+            </div>
+            <div>
+              <h3 class="font-serif text-2xl font-bold text-obsidian">Core Skills</h3>
+              <p class="text-xs text-slate-500 uppercase tracking-wider font-semibold">Editorial &amp; Technical Mastery</p>
+            </div>
+          </div>
+
+          <ul class="space-y-3.5">
+            <li class="flex items-start gap-3.5 bg-white p-3.5 rounded-xl border border-slate-200/80">
+              <span class="w-6 h-6 rounded-full bg-blue-100 text-blue-700 flex items-center justify-center text-xs mt-0.5 flex-shrink-0">
+                <i class="fa-solid fa-check"></i>
+              </span>
+              <div>
+                <span class="font-semibold text-obsidian block">Content &amp; Creative Writing</span>
+                <span class="text-xs text-slate-500">Persuasive long-form articles, narratives, and thought leadership</span>
+              </div>
+            </li>
+            <li class="flex items-start gap-3.5 bg-white p-3.5 rounded-xl border border-slate-200/80">
+              <span class="w-6 h-6 rounded-full bg-blue-100 text-blue-700 flex items-center justify-center text-xs mt-0.5 flex-shrink-0">
+                <i class="fa-solid fa-check"></i>
+              </span>
+              <div>
+                <span class="font-semibold text-obsidian block">E-book Writing &amp; Publishing</span>
+                <span class="text-xs text-slate-500">Manuscript development, structural editing, and digital formatting</span>
+              </div>
+            </li>
+            <li class="flex items-start gap-3.5 bg-white p-3.5 rounded-xl border border-slate-200/80">
+              <span class="w-6 h-6 rounded-full bg-blue-100 text-blue-700 flex items-center justify-center text-xs mt-0.5 flex-shrink-0">
+                <i class="fa-solid fa-check"></i>
+              </span>
+              <div>
+                <span class="font-semibold text-obsidian block">SEO Writing</span>
+                <span class="text-xs text-slate-500">Search-intent optimization for organic visibility and authority</span>
+              </div>
+            </li>
+            <li class="flex items-start gap-3.5 bg-white p-3.5 rounded-xl border border-slate-200/80">
+              <span class="w-6 h-6 rounded-full bg-blue-100 text-blue-700 flex items-center justify-center text-xs mt-0.5 flex-shrink-0">
+                <i class="fa-solid fa-check"></i>
+              </span>
+              <div>
+                <span class="font-semibold text-obsidian block">Digital Marketing Strategy</span>
+                <span class="text-xs text-slate-500">Funnel-aligned campaigns that drive audience trust and conversions</span>
+              </div>
+            </li>
+            <li class="flex items-start gap-3.5 bg-white p-3.5 rounded-xl border border-slate-200/80">
+              <span class="w-6 h-6 rounded-full bg-blue-100 text-blue-700 flex items-center justify-center text-xs mt-0.5 flex-shrink-0">
+                <i class="fa-solid fa-check"></i>
+              </span>
+              <div>
+                <span class="font-semibold text-obsidian block">Video Editing &amp; Storytelling</span>
+                <span class="text-xs text-slate-500">Educational &amp; promotional video scripting and editing (CapCut, InShot)</span>
+              </div>
+            </li>
+            <li class="flex items-start gap-3.5 bg-white p-3.5 rounded-xl border border-slate-200/80">
+              <span class="w-6 h-6 rounded-full bg-blue-100 text-blue-700 flex items-center justify-center text-xs mt-0.5 flex-shrink-0">
+                <i class="fa-solid fa-check"></i>
+              </span>
+              <div>
+                <span class="font-semibold text-obsidian block">Graphic Design (Canva)</span>
+                <span class="text-xs text-slate-500">High-impact visual assets, e-book covers, carousels, and banners</span>
+              </div>
+            </li>
+            <li class="flex items-start gap-3.5 bg-white p-3.5 rounded-xl border border-slate-200/80">
+              <span class="w-6 h-6 rounded-full bg-blue-100 text-blue-700 flex items-center justify-center text-xs mt-0.5 flex-shrink-0">
+                <i class="fa-solid fa-check"></i>
+              </span>
+              <div>
+                <span class="font-semibold text-obsidian block">Audience Engagement &amp; Brand Voice</span>
+                <span class="text-xs text-slate-500">Consistent, resonant brand identity across digital ecosystems</span>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Right Card: Client Services -->
+        <div class="rounded-3xl bg-obsidian text-white border border-slate-800 p-7 sm:p-9 shadow-editorial">
+          <div class="flex items-center gap-4 mb-6">
+            <div class="w-12 h-12 rounded-2xl bg-blue-700 text-white flex items-center justify-center text-xl shadow-md">
+              <i class="fa-solid fa-briefcase"></i>
+            </div>
+            <div>
+              <h3 class="font-serif text-2xl font-bold text-white">Services</h3>
+              <p class="text-xs text-amber-400 uppercase tracking-wider font-semibold">Executive Solutions for Brands &amp; Authors</p>
+            </div>
+          </div>
+
+          <ul class="space-y-3.5">
+            <li class="flex items-start gap-3.5 bg-slate-900/90 p-3.5 rounded-xl border border-slate-800">
+              <span class="w-6 h-6 rounded-full bg-amber-500/20 text-amber-400 flex items-center justify-center text-xs mt-0.5 flex-shrink-0">
+                <i class="fa-solid fa-star"></i>
+              </span>
+              <div>
+                <span class="font-semibold text-white block">Content &amp; Creative Writing</span>
+                <span class="text-xs text-slate-400">Custom articles, brand stories, and high-converting editorial copy</span>
+              </div>
+            </li>
+            <li class="flex items-start gap-3.5 bg-slate-900/90 p-3.5 rounded-xl border border-slate-800">
+              <span class="w-6 h-6 rounded-full bg-amber-500/20 text-amber-400 flex items-center justify-center text-xs mt-0.5 flex-shrink-0">
+                <i class="fa-solid fa-star"></i>
+              </span>
+              <div>
+                <span class="font-semibold text-white block">E-book Writing &amp; Publishing</span>
+                <span class="text-xs text-slate-400">End-to-end ghostwriting and launch prep for Amazon Kindle &amp; Selar</span>
+              </div>
+            </li>
+            <li class="flex items-start gap-3.5 bg-slate-900/90 p-3.5 rounded-xl border border-slate-800">
+              <span class="w-6 h-6 rounded-full bg-amber-500/20 text-amber-400 flex items-center justify-center text-xs mt-0.5 flex-shrink-0">
+                <i class="fa-solid fa-star"></i>
+              </span>
+              <div>
+                <span class="font-semibold text-white block">Content Strategy &amp; Management</span>
+                <span class="text-xs text-slate-400">Editorial calendars, audience growth roadmaps, and channel management</span>
+              </div>
+            </li>
+            <li class="flex items-start gap-3.5 bg-slate-900/90 p-3.5 rounded-xl border border-slate-800">
+              <span class="w-6 h-6 rounded-full bg-amber-500/20 text-amber-400 flex items-center justify-center text-xs mt-0.5 flex-shrink-0">
+                <i class="fa-solid fa-star"></i>
+              </span>
+              <div>
+                <span class="font-semibold text-white block">Digital Marketing Content</span>
+                <span class="text-xs text-slate-400">Campaign copywriting, newsletters, and conversion-focused assets</span>
+              </div>
+            </li>
+            <li class="flex items-start gap-3.5 bg-slate-900/90 p-3.5 rounded-xl border border-slate-800">
+              <span class="w-6 h-6 rounded-full bg-amber-500/20 text-amber-400 flex items-center justify-center text-xs mt-0.5 flex-shrink-0">
+                <i class="fa-solid fa-star"></i>
+              </span>
+              <div>
+                <span class="font-semibold text-white block">Video Editing &amp; Visual Storytelling</span>
+                <span class="text-xs text-slate-400">Training videos, brand explainers, and short-form social reels</span>
+              </div>
+            </li>
+            <li class="flex items-start gap-3.5 bg-slate-900/90 p-3.5 rounded-xl border border-slate-800">
+              <span class="w-6 h-6 rounded-full bg-amber-500/20 text-amber-400 flex items-center justify-center text-xs mt-0.5 flex-shrink-0">
+                <i class="fa-solid fa-star"></i>
+              </span>
+              <div>
+                <span class="font-semibold text-white block">Graphic Design for Digital Media</span>
+                <span class="text-xs text-slate-400">Branded flyers, carousels, thumbnails, and digital publication layouts</span>
+              </div>
+            </li>
+            <li class="flex items-start gap-3.5 bg-slate-900/90 p-3.5 rounded-xl border border-slate-800">
+              <span class="w-6 h-6 rounded-full bg-amber-500/20 text-amber-400 flex items-center justify-center text-xs mt-0.5 flex-shrink-0">
+                <i class="fa-solid fa-star"></i>
+              </span>
+              <div>
+                <span class="font-semibold text-white block">Brand Messaging &amp; Story Development</span>
+                <span class="text-xs text-slate-400">Core positioning frameworks that differentiate leaders in crowded markets</span>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       4. "WHAT I DO" — INTERACTIVE PORTFOLIO & FEATURED PROJECTS SHOWCASE
+       ===================================================================== -->
+  <section id="portfolio" class="py-20 sm:py-24 bg-softSlate border-y border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <!-- Section Heading -->
+      <div class="text-center max-w-3xl mx-auto mb-10">
+        <span class="text-xs font-bold uppercase tracking-widest text-blue-700">Selected Work &amp; Channels</span>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-obsidian mt-2">What I Do</h2>
+        <p class="text-slate-600 mt-3 text-base sm:text-lg">
+          Explore my multi-disciplinary work across YouTube training, Amazon Kindle &amp; Selar e-book publishing, executive content writing, and Canva brand design.
+        </p>
+      </div>
+
+      <!-- Interactive Category Filter Pills -->
+      <div class="flex flex-wrap items-center justify-center gap-2.5 sm:gap-3 mb-12" role="tablist" aria-label="Portfolio Categories">
+        <button type="button" onclick="filterProjects('all', this)" class="filter-btn active px-5 py-2.5 rounded-full text-sm font-semibold bg-obsidian text-white shadow-sm transition-all">
+          All Projects
+        </button>
+        <button type="button" onclick="filterProjects('video', this)" class="filter-btn px-5 py-2.5 rounded-full text-sm font-semibold bg-white text-slate-700 hover:bg-slate-100 border border-slate-200 transition-all">
+          Training &amp; Video
+        </button>
+        <button type="button" onclick="filterProjects('ebook', this)" class="filter-btn px-5 py-2.5 rounded-full text-sm font-semibold bg-white text-slate-700 hover:bg-slate-100 border border-slate-200 transition-all">
+          E-Book Publishing
+        </button>
+        <button type="button" onclick="filterProjects('content', this)" class="filter-btn px-5 py-2.5 rounded-full text-sm font-semibold bg-white text-slate-700 hover:bg-slate-100 border border-slate-200 transition-all">
+          Content &amp; LinkedIn
+        </button>
+        <button type="button" onclick="filterProjects('design', this)" class="filter-btn px-5 py-2.5 rounded-full text-sm font-semibold bg-white text-slate-700 hover:bg-slate-100 border border-slate-200 transition-all">
+          Graphic Design (Canva)
+        </button>
+      </div>
+
+      <!-- Featured Core Pillars Grid (4 Main Categories from Portfolio) -->
+      <div id="projects-grid" class="grid grid-cols-1 md:grid-cols-2 gap-8">
+        
+        <!-- Project Pillar 1: Content Training Videos & Storytelling Projects -->
+        <article data-category="video" class="project-card bg-white rounded-3xl border border-slate-200 overflow-hidden shadow-card flex flex-col justify-between">
+          <div>
+            <!-- Visual Header Banner -->
+            <div class="h-44 bg-gradient-to-r from-obsidian via-slate-900 to-red-950 p-6 flex flex-col justify-between relative overflow-hidden">
+              <div class="flex items-center justify-between relative z-10">
+                <span class="px-3 py-1 rounded-full bg-red-600/20 border border-red-500/40 text-red-300 text-xs font-semibold flex items-center gap-1.5">
+                  <i class="fa-brands fa-youtube"></i> YouTube Platform
+                </span>
+                <span class="text-xs font-medium text-slate-300 bg-slate-800/80 px-3 py-1 rounded-full">
+                  Content Writer / Instructor
+                </span>
+              </div>
+              <div class="relative z-10">
+                <h3 class="font-serif text-2xl font-bold text-white">Content Training Videos &amp; Storytelling Projects</h3>
+              </div>
+              <i class="fa-brands fa-youtube text-8xl text-white/5 absolute -bottom-4 -right-4"></i>
+            </div>
+
+            <!-- Details Body -->
+            <div class="p-6 sm:p-7 space-y-4">
+              <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+                Scripted, instructed, and edited educational video tutorials and visual storytelling modules designed to simplify complex digital writing and content creation strategies for online learners.
+              </p>
+              <div class="flex flex-wrap gap-2 pt-1">
+                <span class="px-3 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-semibold">Platform: YouTube</span>
+                <span class="px-3 py-1 rounded-lg bg-blue-50 text-blue-700 text-xs font-semibold">Tools: CapCut, InShot, Canva</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card Footer Action -->
+          <div class="px-6 sm:px-7 py-4 bg-slate-50 border-t border-slate-100 flex items-center justify-between">
+            <button type="button" onclick="openProjectModal('video')" class="text-sm font-semibold text-blue-700 hover:text-blue-800 inline-flex items-center gap-2">
+              <span>Inspect Project Scope</span>
+              <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
+            </button>
+            <!-- Replace href="#" with your exact YouTube Channel/Playlist URL -->
+            <a href="https://www.youtube.com" target="_blank" rel="noopener noreferrer" class="text-xs font-semibold text-slate-600 hover:text-obsidian underline">
+              Visit YouTube Channel &rarr;
+            </a>
+          </div>
+        </article>
+
+        <!-- Project Pillar 2: E-book Writing & Publishing Projects -->
+        <article data-category="ebook" class="project-card bg-white rounded-3xl border border-slate-200 overflow-hidden shadow-card flex flex-col justify-between">
+          <div>
+            <!-- Visual Header Banner -->
+            <div class="h-44 bg-gradient-to-r from-obsidian via-blue-950 to-amber-950 p-6 flex flex-col justify-between relative overflow-hidden">
+              <div class="flex items-center justify-between relative z-10">
+                <span class="px-3 py-1 rounded-full bg-amber-500/20 border border-amber-400/40 text-amber-300 text-xs font-semibold flex items-center gap-1.5">
+                  <i class="fa-solid fa-book-open"></i> Selar &amp; Amazon Kindle
+                </span>
+                <span class="text-xs font-medium text-slate-300 bg-slate-800/80 px-3 py-1 rounded-full">
+                  Author &amp; Ghostwriter
+                </span>
+              </div>
+              <div class="relative z-10">
+                <h3 class="font-serif text-2xl font-bold text-white">E-Book Writing &amp; Digital Publishing Projects</h3>
+              </div>
+              <i class="fa-solid fa-book-bookmark text-8xl text-white/5 absolute -bottom-4 -right-4"></i>
+            </div>
+
+            <!-- Details Body -->
+            <div class="p-6 sm:p-7 space-y-4">
+              <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+                Transformed raw executive concepts, legal frameworks, and educational manuscripts into polished, market-ready digital publications published globally on Amazon Kindle and Selar.
+              </p>
+              <div class="flex flex-wrap gap-2 pt-1">
+                <span class="px-3 py-1 rounded-lg bg-amber-50 text-amber-800 text-xs font-semibold">Platform: Selar</span>
+                <span class="px-3 py-1 rounded-lg bg-blue-50 text-blue-700 text-xs font-semibold">Platform: Amazon Kindle</span>
+                <span class="px-3 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-semibold">Legal &amp; Educational E-Books</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card Footer Action -->
+          <div class="px-6 sm:px-7 py-4 bg-slate-50 border-t border-slate-100 flex items-center justify-between">
+            <button type="button" onclick="openProjectModal('ebook')" class="text-sm font-semibold text-blue-700 hover:text-blue-800 inline-flex items-center gap-2">
+              <span>View Publishing Details</span>
+              <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
+            </button>
+            <div class="flex items-center gap-3 text-xs font-semibold">
+              <!-- Replace href URLs with your exact Selar & Amazon author store links -->
+              <a href="https://selar.co" target="_blank" rel="noopener noreferrer" class="text-slate-600 hover:text-obsidian underline">Selar Store</a>
+              <span class="text-slate-300">|</span>
+              <a href="https://www.amazon.com/kindle-dbs/entity/author" target="_blank" rel="noopener noreferrer" class="text-slate-600 hover:text-obsidian underline">Amazon Kindle</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project Pillar 3: Content Writing & Digital Social Media Content -->
+        <article data-category="content" class="project-card bg-white rounded-3xl border border-slate-200 overflow-hidden shadow-card flex flex-col justify-between">
+          <div>
+            <!-- Visual Header Banner -->
+            <div class="h-44 bg-gradient-to-r from-obsidian via-slate-900 to-blue-900 p-6 flex flex-col justify-between relative overflow-hidden">
+              <div class="flex items-center justify-between relative z-10">
+                <span class="px-3 py-1 rounded-full bg-blue-500/20 border border-blue-400/40 text-blue-300 text-xs font-semibold flex items-center gap-1.5">
+                  <i class="fa-brands fa-linkedin"></i> LinkedIn &amp; Facebook
+                </span>
+                <span class="text-xs font-medium text-slate-300 bg-slate-800/80 px-3 py-1 rounded-full">
+                  Content Strategist
+                </span>
+              </div>
+              <div class="relative z-10">
+                <h3 class="font-serif text-2xl font-bold text-white">Content Writing &amp; Digital Brand Storytelling</h3>
+              </div>
+              <i class="fa-solid fa-feather-pointed text-8xl text-white/5 absolute -bottom-4 -right-4"></i>
+            </div>
+
+            <!-- Details Body -->
+            <div class="p-6 sm:p-7 space-y-4">
+              <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+                Crafted executive thought-leadership posts, educational articles, brand storytelling series, and high-engagement community content tailored for LinkedIn professionals and Facebook audiences.
+              </p>
+              <div class="flex flex-wrap gap-2 pt-1">
+                <span class="px-3 py-1 rounded-lg bg-blue-50 text-blue-700 text-xs font-semibold">Platform: LinkedIn</span>
+                <span class="px-3 py-1 rounded-lg bg-indigo-50 text-indigo-700 text-xs font-semibold">Platform: Facebook</span>
+                <span class="px-3 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-semibold">Thought Leadership &amp; Copy</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card Footer Action -->
+          <div class="px-6 sm:px-7 py-4 bg-slate-50 border-t border-slate-100 flex items-center justify-between">
+            <button type="button" onclick="openProjectModal('content')" class="text-sm font-semibold text-blue-700 hover:text-blue-800 inline-flex items-center gap-2">
+              <span>Explore Content Samples</span>
+              <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
+            </button>
+            <div class="flex items-center gap-3 text-xs font-semibold">
+              <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer" class="text-slate-600 hover:text-obsidian underline">LinkedIn</a>
+              <span class="text-slate-300">|</span>
+              <a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer" class="text-slate-600 hover:text-obsidian underline">Facebook</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project Pillar 4: Graphic Design Projects (Platform: Canva) -->
+        <article data-category="design" class="project-card bg-obsidian text-white rounded-3xl border border-slate-800 overflow-hidden shadow-editorial flex flex-col justify-between">
+          <div>
+            <!-- Visual Header Banner -->
+            <div class="h-44 bg-gradient-to-r from-charcoal via-slate-900 to-teal-950 p-6 flex flex-col justify-between relative overflow-hidden border-b border-slate-800">
+              <div class="flex items-center justify-between relative z-10">
+                <span class="px-3 py-1 rounded-full bg-teal-500/20 border border-teal-400/40 text-teal-300 text-xs font-semibold flex items-center gap-1.5">
+                  <i class="fa-solid fa-palette"></i> Platform: Canva
+                </span>
+                <span class="text-xs font-medium text-amber-300 bg-slate-800 px-3 py-1 rounded-full">
+                  Visual Brand Designer
+                </span>
+              </div>
+              <div class="relative z-10">
+                <h3 class="font-serif text-2xl font-bold text-white">Graphic Design Projects</h3>
+              </div>
+              <i class="fa-solid fa-swatchbook text-8xl text-white/5 absolute -bottom-4 -right-4"></i>
+            </div>
+
+            <!-- Details Body -->
+            <div class="p-6 sm:p-7 space-y-4">
+              <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
+                I design clean, engaging, and brand-aligned graphics tailored for digital platforms and social media marketing across five core deliverables:
+              </p>
+              <ul class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-xs sm:text-sm text-slate-200">
+                <li class="flex items-center gap-2 bg-slate-900/90 px-3 py-2 rounded-xl border border-slate-800">
+                  <i class="fa-solid fa-circle-check text-amber-400 text-xs"></i>
+                  <span>Social media flyers &amp; posts (Facebook)</span>
+                </li>
+                <li class="flex items-center gap-2 bg-slate-900/90 px-3 py-2 rounded-xl border border-slate-800">
+                  <i class="fa-solid fa-circle-check text-amber-400 text-xs"></i>
+                  <span>Promotional graphics (Facebook &amp; YouTube)</span>
+                </li>
+                <li class="flex items-center gap-2 bg-slate-900/90 px-3 py-2 rounded-xl border border-slate-800">
+                  <i class="fa-solid fa-circle-check text-amber-400 text-xs"></i>
+                  <span>E-book Designs (LinkedIn)</span>
+                </li>
+                <li class="flex items-center gap-2 bg-slate-900/90 px-3 py-2 rounded-xl border border-slate-800">
+                  <i class="fa-solid fa-circle-check text-amber-400 text-xs"></i>
+                  <span>Content carousels (Facebook)</span>
+                </li>
+                <li class="flex items-center gap-2 bg-slate-900/90 px-3 py-2 rounded-xl border border-slate-800 sm:col-span-2">
+                  <i class="fa-solid fa-circle-check text-amber-400 text-xs"></i>
+                  <span>Brand visuals and banners (Facebook)</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Card Footer Action -->
+          <div class="px-6 sm:px-7 py-4 bg-slate-900/80 border-t border-slate-800 flex items-center justify-between">
+            <button type="button" onclick="openProjectModal('design')" class="text-sm font-semibold text-amber-400 hover:text-amber-300 inline-flex items-center gap-2">
+              <span>View Canva Design Breakdown</span>
+              <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
+            </button>
+            <span class="text-xs text-slate-400">Canva Pro Suite</span>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       5. CLIENT TESTIMONIALS SECTION
+       ===================================================================== -->
+  <section id="testimonials" class="py-20 sm:py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center max-w-3xl mx-auto mb-14">
+        <span class="text-xs font-bold uppercase tracking-widest text-amber-600">Endorsements &amp; Trust</span>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-obsidian mt-2">Client Testimonials</h2>
+        <p class="text-slate-600 mt-3 text-base sm:text-lg">
+          Trusted by legal principals, executives, and organizations to deliver dependable editorial excellence and measurable brand visibility.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-10">
+        
+        <!-- Testimonial 1: Senior Legal Principal / Executive Client -->
+        <div class="rounded-3xl bg-softSlate border border-slate-200 p-7 sm:p-9 shadow-card flex flex-col justify-between relative">
+          <i class="fa-solid fa-quote-right text-5xl text-slate-200 absolute top-7 right-7"></i>
+          
+          <div class="space-y-5 relative z-10">
+            <!-- 5-Star Rating -->
+            <div class="flex items-center gap-1 text-amber-500 text-sm" aria-label="5 out of 5 stars">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+
+            <blockquote class="text-slate-700 text-base sm:text-lg leading-relaxed italic">
+              &ldquo;From the very beginning, Ngozi demonstrated a strong grasp of creative writing and publishing standards, helping us transform raw concepts and manuscripts into polished, professional eBooks that align with our brand voice. Ngozi is a resourceful, reliable, and highly skilled professional, and I would confidently recommend her services to anyone seeking top-quality eBook writing, editing, or digital publishing support.&rdquo;
+            </blockquote>
+          </div>
+
+          <!-- Client Attribution -->
+          <div class="pt-6 mt-6 border-t border-slate-200/90 flex items-center gap-4">
+            <div class="w-14 h-14 rounded-2xl overflow-hidden bg-obsidian flex-shrink-0 border border-slate-300 shadow-sm">
+              <img 
+                src="./images/client-1.jpg" 
+                alt="Senior Legal Principal & Executive Publishing Client" 
+                class="w-full h-full object-cover"
+                onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"
+              />
+              <div class="hidden w-full h-full flex items-center justify-center bg-gradient-to-br from-obsidian to-blue-900 text-white font-serif font-bold text-lg">
+                LP
+              </div>
+            </div>
+            <div>
+              <p class="font-bold text-obsidian text-base">Senior Legal Principal &amp; Author</p>
+              <p class="text-xs sm:text-sm text-slate-500 font-medium">Executive E-Book &amp; Digital Publishing Client</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimonial 2: Executive Leadership / Organization Client -->
+        <div class="rounded-3xl bg-softSlate border border-slate-200 p-7 sm:p-9 shadow-card flex flex-col justify-between relative">
+          <i class="fa-solid fa-quote-right text-5xl text-slate-200 absolute top-7 right-7"></i>
+          
+          <div class="space-y-5 relative z-10">
+            <!-- 5-Star Rating -->
+            <div class="flex items-center gap-1 text-amber-500 text-sm" aria-label="5 out of 5 stars">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+
+            <blockquote class="text-slate-700 text-base sm:text-lg leading-relaxed italic">
+              &ldquo;During Ngozi's time in our organization, she played a key role in increasing our brand visibility. I would highly recommend Ngozi to any organization seeking a dependable, detail-oriented, and proactive content writer and digital strategist.&rdquo;
+            </blockquote>
+          </div>
+
+          <!-- Client Attribution -->
+          <div class="pt-6 mt-6 border-t border-slate-200/90 flex items-center gap-4">
+            <div class="w-14 h-14 rounded-2xl overflow-hidden bg-obsidian flex-shrink-0 border border-slate-300 shadow-sm">
+              <img 
+                src="./images/client-2.jpg" 
+                alt="Executive Organizational Leadership Client" 
+                class="w-full h-full object-cover"
+                onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"
+              />
+              <div class="hidden w-full h-full flex items-center justify-center bg-gradient-to-br from-amber-700 to-obsidian text-white font-serif font-bold text-lg">
+                EL
+              </div>
+            </div>
+            <div>
+              <p class="font-bold text-obsidian text-base">Executive Leadership &amp; Brand Director</p>
+              <p class="text-xs sm:text-sm text-slate-500 font-medium">Organizational Content &amp; Brand Visibility Client</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       6. CONTACT & HIRE ME SECTION (Static GitHub Pages Ready)
+       ===================================================================== -->
+  <section id="contact" class="py-20 sm:py-24 bg-obsidian text-white relative overflow-hidden">
+    <div class="absolute top-0 right-0 w-96 h-96 bg-blue-700/15 rounded-full blur-3xl pointer-events-none"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+        
+        <!-- Left Column: Direct Contact Cards & One-Click Copy -->
+        <div class="lg:col-span-5 space-y-6">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-widest text-amber-400">Let's Collaborate</span>
+            <h2 class="font-serif text-3xl sm:text-4xl font-bold text-white mt-2">Contact Me</h2>
+            <p class="text-slate-300 mt-3 text-base leading-relaxed">
+              Ready to elevate your brand voice, publish a standout e-book, or scale your digital content strategy? Reach out directly or send a project inquiry.
+            </p>
+          </div>
+
+          <!-- Identity Card -->
+          <div class="p-5 rounded-2xl bg-slate-900/90 border border-slate-800 space-y-4">
+            <div class="flex items-center justify-between border-b border-slate-800 pb-4">
+              <div>
+                <p class="text-xs uppercase tracking-wider text-slate-400">Executive Consultant</p>
+                <p class="font-serif text-xl font-bold text-white mt-0.5">NGOZI OGBUJI</p>
+              </div>
+              <span class="px-3 py-1 rounded-full bg-emerald-500/15 border border-emerald-500/30 text-emerald-300 text-xs font-semibold">
+                <i class="fa-solid fa-globe mr-1"></i> Remotely
+              </span>
+            </div>
+
+            <!-- Email Row -->
+            <div class="flex items-center justify-between gap-3 bg-obsidian p-3.5 rounded-xl border border-slate-800">
+              <div class="flex items-center gap-3 min-w-0">
+                <span class="w-10 h-10 rounded-xl bg-blue-600/20 text-blue-400 flex items-center justify-center flex-shrink-0">
+                  <i class="fa-solid fa-envelope"></i>
+                </span>
+                <div class="min-w-0">
+                  <p class="text-xs text-slate-400">Email Address</p>
+                  <a href="mailto:ngozireagan@gmail.com" class="text-sm sm:text-base font-semibold text-white hover:text-blue-300 truncate block">
+                    ngozireagan@gmail.com
+                  </a>
+                </div>
+              </div>
+              <button type="button" onclick="copyToClipboard('ngozireagan@gmail.com', 'Email address copied to clipboard!')" title="Copy Email" class="p-2.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300 hover:text-white transition-colors flex-shrink-0">
+                <i class="fa-regular fa-copy"></i>
+              </button>
+            </div>
+
+            <!-- Phone / WhatsApp Row -->
+            <div class="flex items-center justify-between gap-3 bg-obsidian p-3.5 rounded-xl border border-slate-800">
+              <div class="flex items-center gap-3 min-w-0">
+                <span class="w-10 h-10 rounded-xl bg-emerald-600/20 text-emerald-400 flex items-center justify-center flex-shrink-0">
+                  <i class="fa-brands fa-whatsapp text-lg"></i>
+                </span>
+                <div class="min-w-0">
+                  <p class="text-xs text-slate-400">Phone &amp; WhatsApp</p>
+                  <a href="tel:+2348061119211" class="text-sm sm:text-base font-semibold text-white hover:text-emerald-300 block">
+                    +2348061119211
+                  </a>
+                </div>
+              </div>
+              <div class="flex items-center gap-1.5 flex-shrink-0">
+                <a href="https://wa.me/2348061119211" target="_blank" rel="noopener noreferrer" title="Chat on WhatsApp" class="p-2.5 rounded-lg bg-emerald-600/20 hover:bg-emerald-600/30 text-emerald-300 transition-colors">
+                  <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </a>
+                <button type="button" onclick="copyToClipboard('+2348061119211', 'Phone number copied to clipboard!')" title="Copy Phone Number" class="p-2.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300 hover:text-white transition-colors">
+                  <i class="fa-regular fa-copy"></i>
+                </button>
+              </div>
+            </div>
+
+            <!-- LinkedIn Profile Row -->
+            <div class="flex items-center justify-between gap-3 bg-obsidian p-3.5 rounded-xl border border-slate-800">
+              <div class="flex items-center gap-3 min-w-0">
+                <span class="w-10 h-10 rounded-xl bg-sky-600/20 text-sky-400 flex items-center justify-center flex-shrink-0">
+                  <i class="fa-brands fa-linkedin-in text-lg"></i>
+                </span>
+                <div class="min-w-0">
+                  <p class="text-xs text-slate-400">Professional Network</p>
+                  <!-- Replace href with your direct LinkedIn profile slug -->
+                  <a href="https://www.linkedin.com/in/ngozi-ogbuji" target="_blank" rel="noopener noreferrer" class="text-sm sm:text-base font-semibold text-white hover:text-sky-300 block">
+                    LinkedIn Profile &rarr;
+                  </a>
+                </div>
+              </div>
+              <a href="https://www.linkedin.com/in/ngozi-ogbuji" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded-lg bg-sky-600/20 hover:bg-sky-600/30 text-sky-300 text-xs font-semibold">
+                Connect
+              </a>
+            </div>
+          </div>
+
+          <!-- Direct CV Download Box -->
+          <div class="p-5 rounded-2xl bg-gradient-to-r from-blue-900/60 to-slate-900 border border-blue-700/40 flex flex-col sm:flex-row items-center justify-between gap-4">
+            <div>
+              <p class="font-semibold text-white text-sm">Need a formal copy of my resume?</p>
+              <p class="text-xs text-slate-300 mt-0.5">Download my complete Curriculum Vitae in PDF format.</p>
+            </div>
+            <a href="./Ngozi_Ogbuji_CV.pdf" download="Ngozi_Ogbuji_CV.pdf" onclick="handleCvDownload(event)" class="w-full sm:w-auto px-4 py-2.5 rounded-xl bg-white text-obsidian hover:bg-slate-100 font-bold text-xs uppercase tracking-wider text-center shadow-sm flex-shrink-0">
+              Download CV
+            </a>
+          </div>
+        </div>
+
+        <!-- Right Column: Interactive Project Inquiry Form (Zero-Backend mailto generator) -->
+        <div class="lg:col-span-7">
+          <div class="rounded-3xl bg-white text-slate-800 p-7 sm:p-10 shadow-2xl">
+            <h3 class="font-serif text-2xl font-bold text-obsidian">Send a Project Inquiry</h3>
+            <p class="text-sm text-slate-500 mt-1">
+              Complete the brief below to launch a pre-formatted project email directly to <span class="font-semibold text-slate-700">ngozireagan@gmail.com</span>.
+            </p>
+
+            <form id="inquiry-form" onsubmit="handleInquirySubmit(event)" class="mt-6 space-y-5">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                <div>
+                  <label for="client-name" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-2">Your Name / Organization *</label>
+                  <input type="text" id="client-name" name="clientName" required placeholder="e.g., Jane Doe / Apex Legal" class="w-full px-4 py-3 rounded-xl bg-softSlate border border-slate-200 focus:border-blue-700 focus:bg-white focus:outline-none text-sm transition-colors" />
+                </div>
+                <div>
+                  <label for="client-email" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-2">Your Email Address *</label>
+                  <input type="email" id="client-email" name="clientEmail" required placeholder="you@company.com" class="w-full px-4 py-3 rounded-xl bg-softSlate border border-slate-200 focus:border-blue-700 focus:bg-white focus:outline-none text-sm transition-colors" />
+                </div>
+              </div>
+
+              <div>
+                <label for="service-type" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-2">Service Needed *</label>
+                <select id="service-type" name="serviceType" class="w-full px-4 py-3 rounded-xl bg-softSlate border border-slate-200 focus:border-blue-700 focus:bg-white focus:outline-none text-sm transition-colors">
+                  <option value="E-Book Writing & Digital Publishing">E-Book Writing &amp; Digital Publishing (Kindle / Selar)</option>
+                  <option value="Content & Creative Writing / SEO">Content &amp; Creative Writing / SEO Articles</option>
+                  <option value="Content Strategy & Social Media Management">Content Strategy &amp; Management (LinkedIn / Facebook)</option>
+                  <option value="Content Training Videos & Storytelling">Content Training Videos &amp; Storytelling (YouTube)</option>
+                  <option value="Graphic Design for Digital Media (Canva)">Graphic Design for Digital Media (Canva)</option>
+                  <option value="Full Brand Messaging & Retainer">Full Brand Messaging &amp; Monthly Retainer</option>
+                </select>
+              </div>
+
+              <div>
+                <label for="project-details" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-2">Project Scope &amp; Timeline *</label>
+                <textarea id="project-details" name="projectDetails" rows="4" required placeholder="Tell me about your project goals, target audience, and preferred timeline..." class="w-full px-4 py-3 rounded-xl bg-softSlate border border-slate-200 focus:border-blue-700 focus:bg-white focus:outline-none text-sm transition-colors"></textarea>
+              </div>
+
+              <div class="pt-2 flex flex-col sm:flex-row items-center gap-4">
+                <button type="submit" class="w-full sm:w-auto px-8 py-4 rounded-xl bg-blue-700 hover:bg-blue-600 text-white font-semibold text-sm shadow-lg transition-all inline-flex items-center justify-center gap-2">
+                  <i class="fa-solid fa-paper-plane"></i>
+                  <span>Compose Project Email</span>
+                </button>
+                <button type="button" onclick="copyInquiryTemplate()" class="w-full sm:w-auto px-5 py-4 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 font-semibold text-sm transition-colors">
+                  Copy Message Text
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       FOOTER & GITHUB PAGES REPO SETUP GUIDE TRIGGER
+       ===================================================================== -->
+  <footer class="bg-charcoal text-slate-400 border-t border-slate-800 py-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-6">
+      <div class="text-center md:text-left">
+        <p class="font-serif text-white font-bold text-base">Ngozi Ogbuji</p>
+        <p class="text-xs text-slate-400 mt-1">
+          &copy; <span id="current-year">2026</span> Ngozi Ogbuji. All Rights Reserved. Available Remotely Worldwide.
+        </p>
+      </div>
+
+      <div class="flex flex-wrap items-center justify-center gap-4 text-xs font-medium">
+        <a href="#top" class="hover:text-white transition-colors">Back to Top</a>
+        <span class="text-slate-700">&bull;</span>
+        <a href="./Ngozi_Ogbuji_CV.pdf" download="Ngozi_Ogbuji_CV.pdf" onclick="handleCvDownload(event)" class="hover:text-white transition-colors">Download CV</a>
+        <span class="text-slate-700">&bull;</span>
+        <button type="button" onclick="openSetupModal()" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-amber-400 font-semibold transition-colors">
+          <i class="fa-brands fa-github"></i>
+          <span>Repo Setup Guide</span>
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =====================================================================
+       MODAL 1: PROJECT DETAILS & LINK PLACEHOLDER PREVIEW MODAL
+       ===================================================================== -->
+  <div id="project-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-obsidian/80 backdrop-blur-sm p-4" role="dialog" aria-modal="true" aria-labelledby="project-modal-title">
+    <div class="bg-white rounded-3xl max-w-xl w-full p-6 sm:p-8 shadow-2xl border border-slate-200 relative animate-fadeIn">
+      <button type="button" onclick="closeProjectModal()" aria-label="Close modal" class="absolute top-5 right-5 w-10 h-10 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-600 flex items-center justify-center">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+
+      <span id="project-modal-badge" class="inline-block px-3 py-1 rounded-full bg-blue-50 text-blue-700 text-xs font-bold uppercase tracking-wider">Category</span>
+      <h3 id="project-modal-title" class="font-serif text-2xl font-bold text-obsidian mt-3">Project Title</h3>
+      <p id="project-modal-desc" class="text-slate-600 text-sm sm:text-base mt-3 leading-relaxed"></p>
+
+      <div class="mt-5 p-4 rounded-2xl bg-softSlate border border-slate-200">
+        <p class="text-xs font-bold uppercase tracking-wider text-slate-500 mb-2">Key Deliverables &amp; Platforms</p>
+        <ul id="project-modal-list" class="space-y-2 text-sm text-slate-700"></ul>
+      </div>
+
+      <div class="mt-6 flex flex-col sm:flex-row items-center justify-between gap-3">
+        <a id="project-modal-link" href="#contact" onclick="closeProjectModal()" class="w-full sm:w-auto px-6 py-3 rounded-xl bg-obsidian hover:bg-slate-800 text-white text-sm font-semibold text-center">
+          Request Similar Work
+        </a>
+        <button type="button" onclick="closeProjectModal()" class="w-full sm:w-auto px-5 py-3 rounded-xl border border-slate-200 hover:bg-slate-50 text-slate-700 text-sm font-medium">
+          Close Preview
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       MODAL 2: GITHUB PAGES REPOSITORY & CV SETUP GUIDE
+       ===================================================================== -->
+  <div id="setup-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-obsidian/80 backdrop-blur-sm p-4" role="dialog" aria-modal="true" aria-labelledby="setup-modal-title">
+    <div class="bg-white rounded-3xl max-w-2xl w-full p-6 sm:p-8 shadow-2xl border border-slate-200 relative max-h-[90vh] overflow-y-auto">
+      <button type="button" onclick="closeSetupModal()" aria-label="Close setup guide" class="absolute top-5 right-5 w-10 h-10 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-600 flex items-center justify-center">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+
+      <div class="flex items-center gap-3 text-obsidian">
+        <span class="w-10 h-10 rounded-xl bg-obsidian text-white flex items-center justify-center text-lg">
+          <i class="fa-brands fa-github"></i>
+        </span>
+        <div>
+          <h3 id="setup-modal-title" class="font-serif text-xl sm:text-2xl font-bold">GitHub Pages Deployment &amp; Asset Guide</h3>
+          <p class="text-xs text-slate-500">How to publish your public portfolio &amp; downloadable PDF CV in 3 minutes</p>
+        </div>
+      </div>
+
+      <div class="mt-6 space-y-5 text-sm text-slate-700">
+        <div>
+          <p class="font-bold text-obsidian mb-2">1. Recommended GitHub Repository Folder Structure</p>
+          <pre class="bg-obsidian text-slate-200 p-4 rounded-2xl text-xs overflow-x-auto leading-relaxed font-mono">your-username.github.io/
+├── index.html               &lt;-- Save this exact portfolio file as index.html
+├── Ngozi_Ogbuji_CV.pdf      &lt;-- Upload your PDF CV here for 1-click download
+└── images/
+    ├── ngozi-hero.jpg       &lt;-- Your main hero portrait photo
+    ├── ngozi-about.jpg      &lt;-- Your secondary About Me portrait photo
+    ├── client-1.jpg         &lt;-- Testimonial 1 client photo (optional)
+    └── client-2.jpg         &lt;-- Testimonial 2 client photo (optional)</pre>
+        </div>
+
+        <div class="space-y-2">
+          <p class="font-bold text-obsidian">2. Enable GitHub Pages Public Hosting</p>
+          <ol class="list-decimal list-inside space-y-1.5 text-slate-600">
+            <li>Create a public repository on GitHub (e.g., <code class="bg-slate-100 px-1.5 py-0.5 rounded text-obsidian">ngozi-portfolio</code> or <code class="bg-slate-100 px-1.5 py-0.5 rounded text-obsidian">ngoziogbuji.github.io</code>).</li>
+            <li>Upload <code class="bg-slate-100 px-1.5 py-0.5 rounded text-obsidian">index.html</code>, <code class="bg-slate-100 px-1.5 py-0.5 rounded text-obsidian">Ngozi_Ogbuji_CV.pdf</code>, and your <code class="bg-slate-100 px-1.5 py-0.5 rounded text-obsidian">images/</code> folder.</li>
+            <li>Go to <strong>Settings &rarr; Pages &rarr; Build and deployment</strong>, select <strong>Deploy from a branch</strong> (<code class="bg-slate-100 px-1.5 py-0.5 rounded text-obsidian">main</code> / <code class="bg-slate-100 px-1.5 py-0.5 rounded text-obsidian">root</code>), and click <strong>Save</strong>.</li>
+            <li>Your live public link will appear at the top of the Pages screen within 60 seconds!</li>
+          </ol>
+        </div>
+
+        <div class="p-4 rounded-2xl bg-amber-50 border border-amber-200 text-amber-900 text-xs leading-relaxed">
+          <strong>Tip for Custom Links:</strong> Search inside <code>index.html</code> for <code>youtube.com</code>, <code>selar.co</code>, <code>amazon.com</code>, or <code>linkedin.com/in/ngozi-ogbuji</code> to paste your exact profile and book URLs anytime.
+        </div>
+      </div>
+
+      <div class="mt-6 flex justify-end">
+        <button type="button" onclick="closeSetupModal()" class="px-6 py-3 rounded-xl bg-blue-700 hover:bg-blue-600 text-white font-semibold text-sm">
+          Got It, Ready to Publish
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       JAVASCRIPT INTERACTIVITY (Mobile Menu, Filters, Copy, Modals, Mailto)
+       ===================================================================== -->
+  <script>
+    // Set dynamic copyright year
+    document.getElementById('current-year').textContent = new Date().getFullYear();
+
+    // 1. Mobile Navigation Toggle
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    const mobileMenuIcon = document.getElementById('mobile-menu-icon');
+
+    mobileMenuBtn.addEventListener('click', () => {
+      const isHidden = mobileMenu.classList.contains('hidden');
+      mobileMenu.classList.toggle('hidden');
+      mobileMenuBtn.setAttribute('aria-expanded', String(isHidden));
+      mobileMenuIcon.className = isHidden ? 'fa-solid fa-xmark text-xl' : 'fa-solid fa-bars text-xl';
+    });
+
+    // Close mobile menu when a link is clicked
+    document.querySelectorAll('.mobile-nav-link').forEach(link => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+        mobileMenuBtn.setAttribute('aria-expanded', 'false');
+        mobileMenuIcon.className = 'fa-solid fa-bars text-xl';
+      });
+    });
+
+    // 2. Toast Notification Helper (Replaces alert())
+    let toastTimeout;
+    function showToast(message, iconClass = 'fa-solid fa-check') {
+      const toast = document.getElementById('toast-notification');
+      const toastMsg = document.getElementById('toast-message');
+      const toastIcon = document.getElementById('toast-icon');
+
+      toastMsg.textContent = message;
+      toastIcon.innerHTML = `<i class="${iconClass}"></i>`;
+
+      toast.classList.remove('hidden');
+      // Trigger reflow for smooth transition
+      void toast.offsetWidth;
+      toast.classList.remove('translate-y-4', 'opacity-0');
+
+      clearTimeout(toastTimeout);
+      toastTimeout = setTimeout(() => {
+        toast.classList.add('translate-y-4', 'opacity-0');
+        setTimeout(() => toast.classList.add('hidden'), 300);
+      }, 3600);
+    }
+
+    // 3. Copy-to-Clipboard Helper (Uses document.execCommand fallback for iframe safety)
+    function copyToClipboard(text, successMessage) {
+      try {
+        const tempInput = document.createElement('textarea');
+        tempInput.value = text;
+        tempInput.style.position = 'fixed';
+        tempInput.style.left = '-9999px';
+        document.body.appendChild(tempInput);
+        tempInput.select();
+        document.execCommand('copy');
+        document.body.removeChild(tempInput);
+        showToast(successMessage, 'fa-solid fa-clipboard-check');
+      } catch (err) {
+        showToast('Unable to copy automatically. Please select and copy manually.', 'fa-solid fa-circle-info');
+      }
+    }
+
+    // 4. CV Download Feedback
+    function handleCvDownload(event) {
+      // Allows native <a download="./Ngozi_Ogbuji_CV.pdf"> to proceed while informing user
+      showToast('Downloading Ngozi_Ogbuji_CV.pdf (Ensure PDF is in your repo root)', 'fa-solid fa-file-pdf');
+    }
+
+    // 5. Portfolio Category Filtering
+    function filterProjects(category, btnElement) {
+      // Update active button styles
+      document.querySelectorAll('.filter-btn').forEach(btn => {
+        btn.classList.remove('bg-obsidian', 'text-white', 'shadow-sm');
+        btn.classList.add('bg-white', 'text-slate-700', 'border', 'border-slate-200');
+      });
+      btnElement.classList.remove('bg-white', 'text-slate-700', 'border', 'border-slate-200');
+      btnElement.classList.add('bg-obsidian', 'text-white', 'shadow-sm');
+
+      // Show/Hide cards
+      const cards = document.querySelectorAll('#projects-grid article');
+      cards.forEach(card => {
+        const cardCat = card.getAttribute('data-category');
+        if (category === 'all' || cardCat === category) {
+          card.classList.remove('hidden');
+        } else {
+          card.classList.add('hidden');
+        }
+      });
+    }
+
+    // 6. Project Details Modal Data & Controls
+    const projectDetailsData = {
+      video: {
+        badge: 'YouTube & Video Storytelling',
+        title: 'Content Training Videos & Storytelling Projects',
+        desc: 'End-to-end educational video production focused on content strategy, writing tutorials, and digital growth. Designed to educate creators and entrepreneurs with clear, actionable frameworks.',
+        items: [
+          'Platform: YouTube (Training & Educational Series)',
+          'Role: Content Writer, Scriptwriter & On-Camera / Voice Instructor',
+          'Production Tools: CapCut, InShot, and Canva for thumbnails & visual overlays'
+        ]
+      },
+      ebook: {
+        badge: 'Digital Publishing & Ghostwriting',
+        title: 'E-Book Writing & Publishing Projects',
+        desc: 'Comprehensive manuscript development—from structuring raw ideas and legal/educational drafts to formatting, cover direction, and storefront publishing.',
+        items: [
+          'Publishing Platforms: Amazon Kindle Direct Publishing (KDP) & Selar',
+          'Genres: Legal E-Books, Educational Guides, Non-Fiction & Thought Leadership',
+          'Deliverables: Manuscript Ghostwriting, Developmental Editing & Publishing Setup'
+        ]
+      },
+      content: {
+        badge: 'Editorial & Social Strategy',
+        title: 'Content Writing & Social Media Content',
+        desc: 'Strategic written content engineered to build executive authority, foster community trust, and convert readers into loyal clients.',
+        items: [
+          'Primary Platforms: LinkedIn & Facebook',
+          'Formats: Thought Leadership Articles, Brand Storytelling Posts & Newsletters',
+          'Focus: Audience Engagement, Brand Voice Consistency & SEO Alignment'
+        ]
+      },
+      design: {
+        badge: 'Canva Visual Communication',
+        title: 'Graphic Design Projects (Platform: Canva)',
+        desc: 'Cohesive, scroll-stopping visual assets designed to reinforce written messaging and elevate brand aesthetics across social and publishing channels.',
+        items: [
+          'Social Media Flyers & Posts (Facebook)',
+          'Promotional Graphics (Facebook & YouTube Thumbnails/Banners)',
+          'E-Book Designs & Covers (LinkedIn & Digital Stores)',
+          'Educational Content Carousels (Facebook)',
+          'Brand Visuals & Header Banners (Facebook)'
+        ]
+      }
+    };
+
+    function openProjectModal(key) {
+      const data = projectDetailsData[key];
+      if (!data) return;
+
+      document.getElementById('project-modal-badge').textContent = data.badge;
+      document.getElementById('project-modal-title').textContent = data.title;
+      document.getElementById('project-modal-desc').textContent = data.desc;
+
+      const listEl = document.getElementById('project-modal-list');
+      listEl.innerHTML = data.items
+        .map(item => `<li class="flex items-start gap-2.5"><i class="fa-solid fa-check text-blue-700 mt-1"></i><span>${item}</span></li>`)
+        .join('');
+
+      const modal = document.getElementById('project-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeProjectModal() {
+      const modal = document.getElementById('project-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    // 7. GitHub Repo Setup Modal Controls
+    function openSetupModal() {
+      const modal = document.getElementById('setup-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeSetupModal() {
+      const modal = document.getElementById('setup-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    // Close modals on Escape key or backdrop click
+    window.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        closeProjectModal();
+        closeSetupModal();
+      }
+    });
+
+    ['project-modal', 'setup-modal'].forEach(id => {
+      document.getElementById(id).addEventListener('click', (e) => {
+        if (e.target.id === id) {
+          closeProjectModal();
+          closeSetupModal();
+        }
+      });
+    });
+
+    // 8. Static GitHub Pages Contact Inquiry Builder (mailto:)
+    function handleInquirySubmit(event) {
+      event.preventDefault();
+      const name = document.getElementById('client-name').value.trim();
+      const email = document.getElementById('client-email').value.trim();
+      const service = document.getElementById('service-type').value;
+      const details = document.getElementById('project-details').value.trim();
+
+      const subject = encodeURIComponent(`Portfolio Inquiry: ${service} — from ${name}`);
+      const body = encodeURIComponent(
+        `Hello Ngozi,\n\n` +
+        `I visited your online portfolio and would like to discuss a project.\n\n` +
+        `• Name / Organization: ${name}\n` +
+        `• Contact Email: ${email}\n` +
+        `• Service Needed: ${service}\n\n` +
+        `Project Scope & Timeline:\n${details}\n\n` +
+        `Best regards,\n${name}`
+      );
+
+      showToast('Opening your email client to send inquiry to ngozireagan@gmail.com...', 'fa-solid fa-envelope-open-text');
+      window.location.href = `mailto:ngozireagan@gmail.com?subject=${subject}&body=${body}`;
+    }
+
+    function copyInquiryTemplate() {
+      const name = document.getElementById('client-name').value.trim() || '[Your Name]';
+      const service = document.getElementById('service-type').value;
+      const details = document.getElementById('project-details').value.trim() || '[Project Details]';
+
+      const formatted = `To: ngozireagan@gmail.com\nSubject: Project Inquiry — ${service}\n\nHello Ngozi,\n\nMy name is ${name}. I am interested in your ${service} services.\n\nProject Details:\n${details}`;
+      copyToClipboard(formatted, 'Formatted inquiry copied! Paste it into your email or WhatsApp.');
+    }
+  </script>
+</body>
+</html>
